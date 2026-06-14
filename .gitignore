@@ -1,0 +1,15 @@
+# Data files - ใหญ่ + license issue
+data/raw/*.csv
+
+# Power BI temp files (ตัว .pbix หลัก ยัง commit ได้)
+*.pbix.tmp
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+venv/
+.env
+
+# OS junk
+.DS_Store
+Thumbs.db
